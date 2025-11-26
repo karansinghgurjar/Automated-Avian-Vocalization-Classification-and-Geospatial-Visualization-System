@@ -1,0 +1,6 @@
+gradio==4.26.0
+altair
+soundfile
+cffi
+tensorflow==2.13.0 ; platform_system != 'Windows'  # optional fallback
+# tflite-runtime==2.13.0  # only works on Raspberry Pi or some Linux builds

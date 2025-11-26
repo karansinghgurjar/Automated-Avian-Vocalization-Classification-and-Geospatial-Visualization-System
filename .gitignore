@@ -1,0 +1,87 @@
+# Ignore dataset folders
+data/
+spec_data/
+xeno_wav_data/
+__pycache__/
+*.ipynb_checkpoints/
+
+# Ignore audio files
+*.wav
+*.mp3
+*.flac
+
+# Ignore spectrogram & image files
+*.png
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+# Exception: Allow species images (required for web UI)
+!static/species_images/*.webp
+
+# Ignore large model files
+*.h5
+*.pth
+*.pt
+*.ckpt
+# Exception: Allow the main trained model (tracked via Git LFS)
+!models/saved/audio_classifier_resnet18.pth
+
+# Ignore system/IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+*.log
+
+# Python cache
+*.pyc
+*.pyo
+*.pyd
+
+
+# Ignore Python virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Ignore large data files
+*.wav
+*.mp3
+*.tif
+*.png
+*.jpg
+*.jpeg
+*.npy
+*.pt
+*.pth
+*.h5
+# Exception: Allow the main trained model (tracked via Git LFS)
+!models/saved/audio_classifier_resnet18.pth
+
+# Ignore Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite
+*.h5
+*.log
+.DS_Store
+.env
